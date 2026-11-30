@@ -1,16 +1,13 @@
-## Hi there 👋
+## XClutchGuild — nice to meet you 👋
 
-<!--
-**XClutchGuild/XClutchGuild** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data enthusiast turning messy datasets into clear, actionable stories. Based in Malaysia.
 
-Here are some ideas to get you started:
+- 📝 I keep notes about data engineering
+- 🛠️ Tinkering with side projects on weekends
+- 🚀 Interested in analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=XClutchGuild&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=calm" alt="XClutchGuild GitHub stats" />
+
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=XClutchGuild&hide_border=true&theme=xcode" alt="Contribution graph" />
+
+<img src="https://img.shields.io/badge/Pandas-ff7b72?style=for-the-badge&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/DuckDB-ff7b72?style=for-the-badge&logoColor=white" alt="DuckDB" /> <img src="https://img.shields.io/badge/SQL-ff7b72?style=for-the-badge&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/Jupyter-ff7b72?style=for-the-badge&logoColor=white" alt="Jupyter" />
